@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "title": "Frontend Developer",
+    "company": "Duru",
+    "location": "Bengaluru",
+    "type": "onsite",
+    "skills": ["React", "Next.js", "Tailwind"],
+    "recruiterId": "2",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "2",
+    "title": "React Native Developer",
+    "company": "Swiggy",
+    "location": "Bengaluru",
+    "type": "hybrid",
+    "skills": ["React Native", "TypeScript"],
+    "recruiterId": "2",
+    "createdAt": "2026-12-02"
+  },
+  {
+    "id": "3",
+    "title": "Full Stack Engineer",
+    "company": "Razorpay",
+    "location": "Remote",
+    "type": "remote",
+    "skills": ["Node.js", "React", "PostgreSQL"],
+    "recruiterId": "4",
+    "createdAt": "2026-12-03"
+  },
+  {
+    "id": "4",
+    "title": "Backend Developer",
+    "company": "Zerodha",
+    "location": "Bengaluru",
+    "type": "onsite",
+    "skills": ["Go", "PostgreSQL"],
+    "recruiterId": "4",
+    "createdAt": "2026-12-04"
+  },
+  {
+    "id": "5",
+    "title": "Next.js Developer",
+    "company": "CRED",
+    "location": "Remote",
+    "type": "remote",
+    "skills": ["Next.js", "TanStack Query", "Zustand"],
+    "recruiterId": "2",
+    "createdAt": "2026-12-05"
+  },
+  {
+    "id": "6",
+    "title": "UI Engineer",
+    "company": "Meesho",
+    "location": "Bengaluru",
+    "type": "hybrid",
+    "skills": ["React", "CSS", "Figma"],
+    "recruiterId": "4",
+    "createdAt": "2026-12-06"
+  },
+  {
+    "id": "7",
+    "title": "Senior Frontend Engineer",
+    "company": "Flipkart",
+    "location": "Bengaluru",
+    "type": "hybrid",
+    "skills": ["React", "TypeScript", "Redux Toolkit"],
+    "recruiterId": "2",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "8",
+    "title": "Software Engineer - Web",
+    "company": "Zomato",
+    "location": "Gurugram",
+    "type": "onsite",
+    "skills": ["React", "Node.js", "MongoDB"],
+    "recruiterId": "4",
+    "createdAt": "2026-11-21"
+  },
+  {
+    "id": "9",
+    "title": "Frontend Developer",
+    "company": "Freshworks",
+    "location": "Chennai",
+    "type": "hybrid",
+    "skills": ["React", "JavaScript", "Jest"],
+    "recruiterId": "2",
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "10",
+    "title": "Node.js Developer",
+    "company": "PhonePe",
+    "location": "Pune",
+    "type": "onsite",
+    "skills": ["Node.js", "Express", "PostgreSQL"],
+    "recruiterId": "4",
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": "11",
+    "title": "React Developer",
+    "company": "Groww",
+    "location": "Remote",
+    "type": "remote",
+    "skills": ["React", "Zustand", "Tailwind"],
+    "recruiterId": "2",
+    "createdAt": "2026-11-24"
+  },
+  {
+    "id": "12",
+    "title": "Full Stack Developer",
+    "company": "Postman",
+    "location": "Bengaluru",
+    "type": "hybrid",
+    "skills": ["Next.js", "Node.js", "TypeScript"],
+    "recruiterId": "4",
+    "createdAt": "2026-11-25"
+  },
+  {
+    "id": "13",
+    "title": "Junior Frontend Developer",
+    "company": "Unacademy",
+    "location": "Remote",
+    "type": "remote",
+    "skills": ["HTML", "CSS", "React"],
+    "recruiterId": "2",
+    "createdAt": "2026-11-26"
+  },
+  {
+    "id": "14",
+    "title": ".NET Developer",
+    "company": "Infosys",
+    "location": "Mysuru",
+    "type": "onsite",
+    "skills": ["C#", "ASP.NET", "SQL Server"],
+    "recruiterId": "4",
+    "createdAt": "2026-11-27"
+  },
+  {
+    "id": "15",
+    "title": "Frontend Engineer - Design Systems",
+    "company": "Atlassian",
+    "location": "Bengaluru",
+    "type": "hybrid",
+    "skills": ["React", "TypeScript", "Storybook"],
+    "recruiterId": "2",
+    "createdAt": "2026-11-28"
+  },
+  {
+    "id": "16",
+    "title": "DevOps Engineer",
+    "company": "Hasura",
+    "location": "Remote",
+    "type": "remote",
+    "skills": ["AWS", "Docker", "CI/CD"],
+    "recruiterId": "4",
+    "createdAt": "2026-11-29"
+  },
+  {
+    "id": "17",
+    "title": "Next.js Engineer",
+    "company": "Chargebee",
+    "location": "Chennai",
+    "type": "hybrid",
+    "skills": ["Next.js", "TanStack Query", "Tailwind"],
+    "recruiterId": "2",
+    "createdAt": "2026-11-30"
+  },
+  {
+    "id": "18",
+    "title": "Backend Engineer",
+    "company": "Juspay",
+    "location": "Bengaluru",
+    "type": "onsite",
+    "skills": ["Python", "FastAPI", "PostgreSQL"],
+    "recruiterId": "4",
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "19",
+    "title": "Frontend Developer",
+    "company": "Navi",
+    "location": "Hyderabad",
+    "type": "onsite",
+    "skills": ["React", "Redux Toolkit", "Jest"],
+    "recruiterId": "2",
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": "20",
+    "title": "AI Engineer",
+    "company": "Sarvam AI",
+    "location": "Remote",
+    "type": "remote",
+    "skills": ["Python", "LangGraph", "RAG"],
+    "recruiterId": "4",
+    "createdAt": "2026-12-09"
+  }
+]

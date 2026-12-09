@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Admin",
+    "email": "admin@hireboard.dev",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "2",
+    "name": "Riya Recruiter",
+    "email": "recruiter@hireboard.dev",
+    "password": "recruiter123",
+    "role": "recruiter"
+  },
+  {
+    "id": "3",
+    "name": "Vinay Candidate",
+    "email": "candidate@hireboard.dev",
+    "password": "candidate123",
+    "role": "candidate"
+  },
+  {
+    "id": "4",
+    "name": "Arjun Recruiter",
+    "email": "recruiter2@hireboard.dev",
+    "password": "recruiter123",
+    "role": "recruiter"
+  }
+]
