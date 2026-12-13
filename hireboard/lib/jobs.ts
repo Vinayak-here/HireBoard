@@ -1,6 +1,9 @@
 // build fails if a client component imports this file
 import "server-only";
 
+// Next 16 Cache Components: caching is set per function
+import { cacheLife } from "next/cache";
+
 // low-level JSON reader from the db layer
 import { readJSON } from "@/lib/db";
 
@@ -9,6 +12,12 @@ import type { Job } from "@/lib/types";
 
 // all jobs, newest first 
 export async function getJobs(): Promise<Job[]> {
+  // cache this function's result (shared by pages and /api/jobs)
+  "use cache";
+
+  // refresh in the background at most about every minute
+  cacheLife("minutes");
+
   // read jobs.json and tell TS it holds Job[]
   const jobs = await readJSON<Job[]>("jobs.json");
 
