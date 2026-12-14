@@ -1,38 +1,38 @@
-// build fails if a client component imports this file
 import "server-only";
-
-// Next 16 Cache Components: caching is set per function
 import { cacheLife } from "next/cache";
-
-// low-level JSON reader from the db layer
-import { readJSON } from "@/lib/db";
-
-// type-only import, erased at build time
+import { getDb } from "@/lib/mongodb";
 import type { Job } from "@/lib/types";
 
-// all jobs, newest first 
-export async function getJobs(): Promise<Job[]> {
-  // cache this function's result (shared by pages and /api/jobs)
-  "use cache";
+// hide Mongo's internal _id (ObjectId is not plain data)
+const noMongoId = { projection: { _id: 0 } };
 
-  // refresh in the background at most about every minute
+// all jobs, newest first
+export async function getJobs(): Promise<Job[]> {
+  "use cache";
   cacheLife("minutes");
 
-  // read jobs.json and tell TS it holds Job[]
-  const jobs = await readJSON<Job[]>("jobs.json");
+  const db = await getDb();
 
-  // toSorted returns a NEW array (original untouched)
-  // b - a = descending = newest first
-  return jobs.toSorted(
-    (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-  );
+  return db
+    .collection<Job>("jobs")
+    .find({}, noMongoId)
+    // -1 = descending: the DB sorts now, not JavaScript
+    .sort({ createdAt: -1 })
+    .toArray();
 }
 
-// one job by id, or undefined if not found
+// one job by id, or undefined
 export async function getJobById(id: string): Promise<Job | undefined> {
-  // reuse getJobs so all job logic lives in one place
-  const jobs = await getJobs();
+  "use cache";
+  cacheLife("minutes");
 
-  // params are always strings, and so are our ids
-  return jobs.find((job) => job.id === id);
+  const db = await getDb();
+
+  // findOne returns null when nothing matches
+  const job = await db
+    .collection<Job>("jobs")
+    .findOne({ id }, noMongoId);
+
+  // keep our contract: undefined, not null
+  return job ?? undefined;
 }
